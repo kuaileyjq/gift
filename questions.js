@@ -4,18 +4,18 @@ const gameData = {
     levels: [
         {
             id: 1,
-            question: "你还记得我们第一次见面是什么时候吗？",
+            question: "你还记得我们的密号嘛？",
             effect: "heartAnimation", // 效果类型
             options: [
                 {
-                    text: "2022年6月15日",
+                    text: "老公，我想吃烤羊肉！",
                     hint: "不对哦，再想想~",
-                    nextLevel: 2,
+                    nextLevel: 1,
                     correct: false
                 },
                 {
-                    text: "2023年3月20日",
-                    hint: "没错！那天阳光很好~",
+                    text: "老公，下班买个茄子回来",
+                    hint: "没错！但我们一定不会说这句话的！",
                     nextLevel: 2,
                     correct: true,
                     score: 10
@@ -23,11 +23,11 @@ const gameData = {
                 {
                     text: "我忘了...",
                     hint: "哼！这都能忘？",
-                    nextLevel: 1, // 留在当前关卡
+                    nextLevel: 2, // 留在当前关卡
                     correct: false
                 }
             ],
-            hint: "想想那个春天...",
+            hint: "专属密号",
             score: 0
         },
         {
@@ -36,16 +36,16 @@ const gameData = {
             effect: "sparkles",
             options: [
                 {
-                    text: "温柔善良",
+                    text: "温柔善良对你好",
                     hint: "谢谢~不过还有更特别的吗？",
                     nextLevel: 3,
                     correct: true,
                     score: 10
                 },
                 {
-                    text: "全部！",
+                    text: "英俊潇洒有风度",
                     hint: "哇！真会说话！",
-                    nextLevel: 4, // 跳级到第4关
+                    nextLevel: 3, // 跳级到第4关
                     correct: true,
                     score: 20
                 },
@@ -71,15 +71,15 @@ const gameData = {
                     correct: false
                 },
                 {
-                    text: "咖啡厅",
-                    hint: "聪明！你还记得我点的什么吗？",
+                    text: "公园",
+                    hint: "哇宝宝，这都记得！",
                     nextLevel: 4,
                     correct: true,
                     score: 15
                 },
                 {
-                    text: "公园",
-                    hint: "不对哦，再回忆一下",
+                    text: "ktv",
+                    hint: "那时候还不好意思给你唱歌呢",
                     nextLevel: 3,
                     correct: false
                 }
@@ -109,7 +109,7 @@ const gameData = {
                 {
                     text: "马上见到你",
                     hint: "❤️ 我也好想你 ❤️",
-                    nextLevel: 6, // 特殊结局
+                    nextLevel: 5, // 特殊结局
                     correct: true,
                     score: 30
                 }
@@ -152,16 +152,16 @@ const gameData = {
         {
             id: 6,
             type: "good",
-            title: "谢谢你完成这个游戏！",
+            title: "恭喜宝宝完成这个游戏！",
             message: "和你在一起的每一天都是那么美好，\n感谢你出现在我的生命中。\n希望未来的每一天，都有你相伴。",
-            letter: "亲爱的，\n\n这个游戏虽然简单，但每一道题都是我们共同的回忆。\n谢谢你愿意陪我走过这段旅程。\n\n我想告诉你：\n你是我生命中最美的意外，\n最珍贵的礼物。\n\n无论未来怎样，\n我都想牵着你的手，\n一起走过春夏秋冬。\n\n永远爱你的"
+            letter: "亲爱的，\n\n这个游戏虽然简单，但每一道题都是我们共同的回忆。\n谢谢你愿意陪我走过2000天这段旅程。\n\n我想告诉你：\n你是我生命中最美的存在，\n最珍贵的礼物。\n\n无论未来怎样，\n我都想牵着你的手，\n一起走过春夏秋冬。\n\n永远爱你的齐哥！！"
         },
         {
             id: 7,
             type: "perfect",
             title: "🎊 完美结局！ 🎊",
             message: "哇！你拿到了所有的心！\n这证明你真的非常了解我，也非常爱我！",
-            letter: "给最爱的你：\n\n看到你完美通关，我真的好开心！\n这说明你不仅记得我们所有的美好回忆，\n还深深地爱着我。\n\n和你在一起的时光，\n是我生命中最快乐的时光。\n你的笑容是我每天的动力，\n你的温柔是我最温暖的港湾。\n\n我承诺：\n未来的日子里，\n我会更加珍惜你，\n疼爱你，\n守护你。\n\n谢谢你选择我，\n谢谢你爱我。\n\n永远永远爱你的"
+            letter: "给最爱的你：\n\n希望你会喜欢我给你的礼物！\n即使我准备什么你都会很开心，\n但我希望每次都出乎你的意料。\n\n和你在一起的时光，\n是我生命中最快乐的时光。\n你的笑容是我每天的动力，\n你的温柔是我最温暖的港湾。\n\n我承诺：\n未来的日子里，\n我会更加珍惜你，\n疼爱你，\n守护你。\n\n谢谢你选择我，\n谢谢你爱我。\n\n永远永远爱你的"
         }
     ]
 };

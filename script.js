@@ -103,37 +103,44 @@ let promiseItems = [
     {
         id: crypto.randomUUID(),
         title: '陪你吃遍好吃的',
-        detail: '一起打卡新店，找到最懂你的味道。',
-        steps: ['每月两次新店打卡', '记录评分做成小册子', '解锁你的“心头好”榜单'],
+        detail: '一起探索美味，找到最懂你的味道。',
+        steps: ['想吃什么吃什么', '去尝试一些新美味', '不许在乎价钱'],
         img: 'images/promise-food.jpg'
     },
     {
         id: crypto.randomUUID(),
         title: '给你不间断的惊喜',
         detail: '节日、纪念日、小确幸，频率拉满。',
-        steps: ['每月安排一次小惊喜', '重要日子提前准备礼物', '日常也要有随机拥抱和便签'],
+        steps: ['每次纪念都要给你准备礼物', '让宝宝生活在幸福中', '日常也要有小惊喜！'],
         img: 'images/promise-surprise.jpg'
     },
     {
         id: crypto.randomUUID(),
-        title: '说到做到的浪漫',
-        detail: '你的愿望清单，我的行动清单。',
-        steps: ['列出心愿清单', '逐项设定时间和预算', '完成后拍照存档并写下感受'],
+        title: '工作顺心',
+        detail: '过好我们人生的四分之一',
+        steps: ['上班认真工作', '下班不许内耗，享受生活', '不顺心就要第一个想对方倾诉'],
         img: 'images/promise-romance.jpg'
     },
     {
         id: crypto.randomUUID(),
-        title: '好好拍照存档',
+        title: '多拍照，多纪念',
         detail: '做你的专属摄影师，记录每个甜甜瞬间。',
-        steps: ['学习 3 个新拍照角度', '每次约会至少拍 10 张好照片', '制作年度相册'],
+        steps: ['提高齐哥拍照技术', '丰富宝宝拍照动作', '拍各种意义的照片'],
         img: 'images/promise-photo.jpg'
     },
     {
         id: crypto.randomUUID(),
         title: '旅行计划官',
-        detail: '给你规划一次只属于我们的目的地。',
-        steps: ['选好目的地与季节', '查住宿/美食/交通', '准备一个只告诉你的隐藏行程'],
-        img: 'images/promise-trip.jpg'
+        detail: '规划我们的未来旅行！',
+        steps: ['每年都要出去旅行', '在不同的城市都要留下我们的痕迹', '去看海，去爬山，去get各种我们两人的第一次'],
+        img: 'images/lvxing.jpg'
+    },
+    {
+        id: crypto.randomUUID(),
+        title: '这条宝宝来写！',
+        detail: '',
+        steps: ['', '', ''],
+        img: 'images/jiehun.jpg'
     }
 ];
 
